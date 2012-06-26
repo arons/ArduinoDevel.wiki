@@ -1,5 +1,6 @@
-I've started this project in order to be able to easily start, develop and deploy arduino application in eclipse (or just Ant).
+Eclipse is really a nice IDE and I've started this project in order to be able to easily start, develop and deploy arduino application in eclipse (or just Ant).
 You don't need any additional Eclipse plugin. All you need is ANT and, optional, "Eclipse for C/C++ Developers" (if you want syntax highlighting).
+
 
 # Dependencies
 * Linux: 
@@ -12,4 +13,6 @@ You don't need any additional Eclipse plugin. All you need is ANT and, optional,
 # Install & Use
 Download the project <br>
 `$ git clone git@github.com:arons/ArduinoDevel.git ArduinoDevel`
+
+than have a look under src/yourproject for an example how to use it.
 
