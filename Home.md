@@ -22,4 +22,4 @@ Makefile:
     include $(ARDUINODEVEL)/master.mk
 
 
-check how to use it by exploring simple project under example directory.
+check how to use it by exploring simple project under the example directory.
