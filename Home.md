@@ -7,9 +7,19 @@ If your are using Eclipse, you don't need any additional plugin. Simply use the 
 # Dependencies
 * Arduino SDK
 
-# Install & Use
+# Install 
 Download the project <br>
 `$ git clone git@github.com:arons/ArduinoDevel.git ArduinoDevel`
 
-check how to use it by exploring simple project under example directory.
+#Quick start
+Makefile:
 
+    ARDUINODIR := <your arduino sdk dir>
+    BOARD := uno
+    SERIALDEV := /dev/ttyACM0
+    
+    ARDUINODEVEL := ~/workspace/ArduinoDevel
+    include $(ARDUINODEVEL)/master.mk
+
+
+check how to use it by exploring simple project under example directory.
