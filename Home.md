@@ -8,11 +8,11 @@ If your are using Eclipse, you don't need any additional plugin. Simply use the 
 * [Arduino Software](http://arduino.cc/en/Main/Software)
 
 # Install 
-Download the project <br>
+Download the project: <br>
 `$ git clone git@github.com:arons/ArduinoDevel.git ArduinoDevel`
 
 #Quick start
-Makefile:
+Makefile: 
 
     ARDUINODIR := <your arduino sdk dir>
     BOARD := uno
@@ -21,11 +21,6 @@ Makefile:
     ARDUINODEVEL := ~/workspace/ArduinoDevel
     include $(ARDUINODEVEL)/master.mk
 
+check how to use it by exploring simple project under the `example` directory.
 
-check how to use it by exploring simple project under the example directory.
-
-run:
-
-     $ make help
-
-for a list of possible action
+run `$ make help` for a list of possible action
