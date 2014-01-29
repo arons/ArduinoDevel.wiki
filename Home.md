@@ -14,7 +14,7 @@ or by https:<br>
 `$ git clone https://github.com/arons/ArduinoDevel.git`
 
 #Quick start
-Makefile: 
+Makefile example: 
 
     ARDUINODIR := <your arduino sdk dir>
     BOARD := uno
