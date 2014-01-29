@@ -23,3 +23,9 @@ Makefile:
 
 
 check how to use it by exploring simple project under the example directory.
+
+run:
+
+     $ make help
+
+for a list of possible action
