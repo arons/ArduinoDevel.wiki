@@ -9,7 +9,7 @@ If your are using Eclipse, you don't need any additional plugin. Simply use the 
 
 # Install 
 Download the project: <br>
-`$ git clone git@github.com:arons/ArduinoDevel.git ArduinoDevel`
+`$ git clone git@github.com:arons/ArduinoDevel.git ArduinoDevel` <br>
 or by https:<br>
 `https://github.com/arons/ArduinoDevel.git`
 
