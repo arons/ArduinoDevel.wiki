@@ -5,7 +5,7 @@ If your are using Eclipse, you don't need any additional plugin. Simply use the 
 
 
 # Dependencies
-* Arduino SDK
+* [Arduino Software](http://arduino.cc/en/Main/Software)
 
 # Install 
 Download the project <br>
