@@ -3,6 +3,7 @@ It contains a base Makefile and ANT script. Both of them can be included in your
 
 If your are using Eclipse, you don't need any additional plugin. Simply use the ant script. Optional you can install  "Eclipse for C/C++ Developers" if you want syntax highlighting.
 
+It works under linux and windows.
 
 # Dependencies
 * [Arduino Software](http://arduino.cc/en/Main/Software)
@@ -14,6 +15,7 @@ or by https:<br>
 `$ git clone https://github.com/arons/ArduinoDevel.git`
 
 #Quick start
+Create your project directory and create a Makefile.
 Makefile example: 
 
     ARDUINODIR := <your arduino sdk dir>
@@ -23,6 +25,7 @@ Makefile example:
     ARDUINODEVEL := ~/workspace/ArduinoDevel
     include $(ARDUINODEVEL)/master.mk
 
-check how to use it by exploring simple project under the `example` directory.
+Add your libraries under "lib" directory.
+Check project examples under the `example` directory.
 
 run `$ make help` for a list of possible action
