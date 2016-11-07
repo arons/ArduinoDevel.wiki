@@ -5,6 +5,8 @@ If your are using Eclipse, you don't need any additional plugin. Simply use the 
 
 It works under linux and windows.
 
+Any suggestions or corrections would be greatly appreciated, thx.
+
 # Dependencies
 * [Arduino Software](http://arduino.cc/en/Main/Software)
 
@@ -30,4 +32,3 @@ Check project examples under the `example` directory.
 
 run `$ make help` for a list of possible action
 
-any suggestions or corrections would be greatly appreciated
