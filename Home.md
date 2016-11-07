@@ -29,3 +29,5 @@ Add your libraries under "lib" directory.
 Check project examples under the `example` directory.
 
 run `$ make help` for a list of possible action
+
+any suggestions or corrections would be greatly appreciated
