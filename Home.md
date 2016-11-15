@@ -32,6 +32,6 @@ Check project examples under the `example` directory.
 
 run `$ make help` for a list of possible action
 
-run '$ make boards' to have a list of available board.
+run `$ make boards` to have a list of available board.
 NOTE: for arduino nano you need to specify the CPU as well.
-After you set the BOARD use '$ make board_info' to show the available cpu
+After you set the BOARD use `$ make board_info` to show the available cpu
